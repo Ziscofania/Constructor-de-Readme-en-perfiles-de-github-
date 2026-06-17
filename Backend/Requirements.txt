@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pygithub
+pydantic
+python-dotenv
